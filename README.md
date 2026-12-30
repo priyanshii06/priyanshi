@@ -23,3 +23,19 @@ To start my career as a Data Analyst and use data to support better business dec
 📫 Connect With Me
 
 - GitHub: "Priyanshi" (https://github.com/priyanshii06)
+
+- ---
+
+### 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyanshii06&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshii06&layout=compact&theme=tokyonight)
+
+### 🏷️ Technologies
+
+![Excel](https://img.shields.io/badge/Excel-Intermediate-green)
+![SQL](https://img.shields.io/badge/SQL-Beginner-blue)
+![Power%20BI](https://img.shields.io/badge/Power%20BI-Beginner-yellow)
